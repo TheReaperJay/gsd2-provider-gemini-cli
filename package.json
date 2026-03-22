@@ -1,0 +1,9 @@
+{
+  "name": "gsd-provider-gemini-cli",
+  "private": true,
+  "type": "module",
+  "pi": {
+    "extensions": ["index.ts"]
+  },
+  "dependencies": {}
+}
